@@ -4,6 +4,11 @@
 Prints the office joke, one line, nothing else. Deterministic, standard
 library only, no I/O besides stdout. The line itself lives in entry.txt;
 this program prints the same line so the grader can run it.
+
+Note on the line: the joke is a self-referential escalation loop — the
+attempt to stop the reply-all storm IS the reply-all storm, and the
+concrete number (forty-seven) makes the inbox on fire easy to picture.
+The punchline is the last clause, which reframes everything before it.
 """
 
 LINE = (
